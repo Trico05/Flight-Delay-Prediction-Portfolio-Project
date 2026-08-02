@@ -1,0 +1,58 @@
+# Airline Delay Prediction Using Machine Learning
+
+## Project Overview
+
+This project uses machine learning to predict whether a flight will experience a departure delay of 15 or more minutes using publicly available flight, airport, and weather data.
+
+The goal was to explore whether historical flight information and operational factors could be used to improve delay prediction and identify the key factors contributing to flight disruptions.
+
+## Tools Used
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- XGBoost
+- Matplotlib
+- Seaborn
+
+## Dataset
+
+The dataset used for this project is the 2019 Airline Delays w/Weather and Airport Detail dataset from Kaggle. It contains over 6 million flight records and 40+ features, including:
+
+- Flight scheduling information
+- Airline information
+- Airport data
+- Route information
+- Weather conditions
+- Operational variables
+
+Due to the size of the dataset, the raw data is not included in this repository. Instructions for downloading and preparing the dataset can be found in the Data folder.
+
+## Final Model
+
+The final model was an XGBoost Classifier optimized to improve delayed flight detection while maintaining overall accuracy.
+
+Final Performance:
+
+- Accuracy: 75%
+- Precision: 36%
+- Recall: 42%
+- F1 Score: 39%
+
+## Key Findings
+
+- Departure timing was one of the strongest predictors of flight delays.
+- Weather conditions significantly influenced delay probability.
+- Engineered features such as `DEPARTURE_RISK` and `BAD_WEATHER` improved model interpretability.
+- Flight delays remain difficult to predict using only publicly available historical data due to many real-time operational factors.
+
+##Conclusion 
+## Conclusion
+
+The final model extracted the majority of the predictive performance available from the dataset. After extensive feature engineering, model tuning, and evaluation, model performance began to plateau, indicating that the available variables were not comprehensive enough to achieve a highly accurate flight delay prediction model with strong recall.
+Despite this limitation, the project uncovered valuable insights into the factors influencing flight delays, including the impact of weather conditions, departure timing, and operational patterns. The process of working through this complex prediction problem strengthened my skills in data analytics, feature engineering, predictive modeling, and 
+applying Python machine learning techniques to real-world business problems.
+
+
+
